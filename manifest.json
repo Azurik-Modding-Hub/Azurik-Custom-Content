@@ -529,6 +529,6 @@
     }
   ],
   "needs": {
-    "booblord": "1.4.0"
+    "booblord": "1.5.1"
   }
 }
