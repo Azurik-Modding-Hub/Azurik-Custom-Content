@@ -8,12 +8,12 @@
       "title": "Booblord",
       "author": "Azurik-Modding-Hub",
       "licence": "MIT",
-      "version": 14,
+      "version": 15,
       "files": [
         {
           "path": "variants/booblord/variant.json",
-          "sha256": "9830d08ededcb775b92f76f2044dea87b780e7ebc6915dad7b974ad6638a185f",
-          "size": 127617
+          "sha256": "9d4cfa29e403c5f40667d0c7cb39952fb15a24e13369bc951e21145475697674",
+          "size": 127484
         },
         {
           "path": "clips/booblord/idles.glb",
@@ -79,14 +79,14 @@
           "licence": "the owner's own sounds, used with the owner's permission, 2026-10-21 (D405: 'i am allowed to use them, they can go into the repo and will go into our custom assets repo later'); not under the MIT licence"
         },
         {
-          "path": "variants/booblord/shipped/europe-0bbf0e867227.azkp",
-          "sha256": "0bbf0e8672277e401707271af2fae081b630250cbcf39c736c58bfa1f47322ae",
-          "size": 6078818
+          "path": "variants/booblord/shipped/europe-2b985ab0a4d7.azkp",
+          "sha256": "2b985ab0a4d7d6385b3c282832ae227163d62a4717e66cc66909e04ebca8362c",
+          "size": 5962327
         },
         {
-          "path": "variants/booblord/shipped/usa-3a4c846828c5.azkp",
-          "sha256": "3a4c846828c55793463deb57ba3f41b0b460b3fc6fed3ed7ab2e5945aac5825e",
-          "size": 6090178
+          "path": "variants/booblord/shipped/usa-2f5d71abb5ec.azkp",
+          "sha256": "2f5d71abb5ecb59dd8cc520858c7cbd4ba2747829c12f42238a615f7c592fe2a",
+          "size": 5965265
         },
         {
           "path": "variants/booblord/shipped/parts/0715c949129eb894.azkp",
@@ -354,9 +354,9 @@
           "size": 5749
         },
         {
-          "path": "variants/booblord/shipped/parts/0043031e4b87a43a.azkp",
-          "sha256": "0043031e4b87a43a5220e4313da5dcec40f52b44c1c79e6197bc629ede10d1ec",
-          "size": 5823235
+          "path": "variants/booblord/shipped/parts/0ff7978509ffa971.azkp",
+          "sha256": "0ff7978509ffa971b57ff12a017b4dc86863038f9edb421557d21ee7b10d69b2",
+          "size": 2378092
         },
         {
           "path": "variants/booblord/shipped/parts/0b96d9ad059d3b79.azkp",
@@ -369,24 +369,24 @@
           "size": 3743567
         },
         {
-          "path": "variants/booblord/shipped/parts/2a8b7db11d840ba0.azkp",
-          "sha256": "2a8b7db11d840ba0e9920cfcc847568241b1ae4aa1b5f5351d85bb2cc6dff39a",
-          "size": 4839599
+          "path": "variants/booblord/shipped/parts/60b91cdf61ccda0d.azkp",
+          "sha256": "60b91cdf61ccda0dd7569b82012bd141e9689aef946bcc2bae0cc4d4be366e38",
+          "size": 2384541
         },
         {
-          "path": "variants/booblord/shipped/parts/2aad634108572beb.azkp",
-          "sha256": "2aad634108572beb8d371f1c37b200d0a24adf0a9d145162f949a1d4d9e38606",
-          "size": 5368481
+          "path": "variants/booblord/shipped/parts/2485255d240592fd.azkp",
+          "sha256": "2485255d240592fd98b97ea539562744c26e0fa2ff26e9feb72916469d59aea1",
+          "size": 5172160
         },
         {
-          "path": "variants/booblord/shipped/parts/2e67ef48d8571d3e.azkp",
-          "sha256": "2e67ef48d8571d3ee975f55129454dd79bff14aec9870edcdb5daa558ec7a3ff",
-          "size": 5624396
+          "path": "variants/booblord/shipped/parts/25c165f6abcd52a4.azkp",
+          "sha256": "25c165f6abcd52a44f2d230ceea446339dbd471dbf42af138e98f6ef531ac20a",
+          "size": 5369762
         },
         {
-          "path": "variants/booblord/shipped/parts/359115de9ec7f436.azkp",
-          "sha256": "359115de9ec7f4362c886b71a7cc2862d17cba0f69ee0b88f5ab75c4ea187772",
-          "size": 5368161
+          "path": "variants/booblord/shipped/parts/2022b4e758059ce0.azkp",
+          "sha256": "2022b4e758059ce0fe5e9defe060fcf8a1ea68f9552743d76d99f986a244690a",
+          "size": 5369636
         },
         {
           "path": "variants/booblord/shipped/parts/44b17e1026af6c3f.azkp",
@@ -394,19 +394,19 @@
           "size": 2858376
         },
         {
-          "path": "variants/booblord/shipped/parts/48b8e55072a2dab1.azkp",
-          "sha256": "48b8e55072a2dab13ba2db4b56fa6a72f0831f40dd38fa64bc27c0ad4cd15909",
-          "size": 5823327
+          "path": "variants/booblord/shipped/parts/f010d8365ba52126.azkp",
+          "sha256": "f010d8365ba52126954c71b22406a49ee917017d32192991336f572ce95f0623",
+          "size": 4840081
         },
         {
-          "path": "variants/booblord/shipped/parts/495fc258930bb4d7.azkp",
-          "sha256": "495fc258930bb4d711b399f3c9333001652eb4b7397d4d62caa5d0ff576d18b1",
-          "size": 2384178
+          "path": "variants/booblord/shipped/parts/2cea4c9f63eac1db.azkp",
+          "sha256": "2cea4c9f63eac1dbf5bf0f691c97c41b6fdd717af31a980cb6178207adcc29da",
+          "size": 4839953
         },
         {
-          "path": "variants/booblord/shipped/parts/df044eca5f34ce06.azkp",
-          "sha256": "df044eca5f34ce060c63ef648f2f64296e76e22e66d5eac91362ee5e2f965543",
-          "size": 121
+          "path": "variants/booblord/shipped/parts/2131d63457804218.azkp",
+          "sha256": "2131d634578042180f82c07a66fa3fc2924fb78c4b415c9c45c4ca0576f88d17",
+          "size": 4643313
         },
         {
           "path": "variants/booblord/shipped/parts/51e35b93dc6853c1.azkp",
@@ -419,9 +419,9 @@
           "size": 2311853
         },
         {
-          "path": "variants/booblord/shipped/parts/9d9857ec861cf7e9.azkp",
-          "sha256": "9d9857ec861cf7e95a9547531dcca3fb8eadd78a3a0b4870d80f3e86e57d9914",
-          "size": 121
+          "path": "variants/booblord/shipped/parts/27e1a0346f2ad5c0.azkp",
+          "sha256": "27e1a0346f2ad5c0eddc8f0953e241bc4f58b2a3a14f129b1ffa5c29ba949aad",
+          "size": 5825305
         },
         {
           "path": "variants/booblord/shipped/parts/7aabb960194fdd24.azkp",
@@ -434,9 +434,9 @@
           "size": 150306
         },
         {
-          "path": "variants/booblord/shipped/parts/89e37a31d4b053f1.azkp",
-          "sha256": "89e37a31d4b053f14e7a66cd273bad74dd49ae4b61a7c09dcac273864fd7560d",
-          "size": 4642178
+          "path": "variants/booblord/shipped/parts/04f0c33ca7785e42.azkp",
+          "sha256": "04f0c33ca7785e42f02386ba061a744adfe8eab873f7cedcc9399d9eae098b9a",
+          "size": 5824747
         },
         {
           "path": "variants/booblord/shipped/parts/954850a77a99ec76.azkp",
@@ -444,9 +444,9 @@
           "size": 3942870
         },
         {
-          "path": "variants/booblord/shipped/parts/a415674c4104c735.azkp",
-          "sha256": "a415674c4104c7358f15d2498da4124a598b62edacbafaa92ce28a7ff8ca5430",
-          "size": 5169741
+          "path": "variants/booblord/shipped/parts/d69c8dd64db063eb.azkp",
+          "sha256": "d69c8dd64db063ebb24873de30d900f14af93192f09504ce9e79d569deaac725",
+          "size": 5626368
         },
         {
           "path": "variants/booblord/shipped/parts/ab3f1f063031245f.azkp",
@@ -479,9 +479,9 @@
           "size": 64024
         },
         {
-          "path": "variants/booblord/shipped/parts/cc81549b269fc6c7.azkp",
-          "sha256": "cc81549b269fc6c75644d71104c538dcb02acdf9999178ff406a0bd86c5d7f81",
-          "size": 2389307
+          "path": "variants/booblord/shipped/parts/d040ec6aada0fba9.azkp",
+          "sha256": "d040ec6aada0fba9c8a1dddeac67987a4577bc46bfa9ea72adc5b5ac3f53b397",
+          "size": 121
         },
         {
           "path": "variants/booblord/shipped/parts/d71ac8a8a5e76301.azkp",
@@ -494,9 +494,9 @@
           "size": 766473
         },
         {
-          "path": "variants/booblord/shipped/parts/ea884a7c47356dd4.azkp",
-          "sha256": "ea884a7c47356dd4f2d252b49537d76615ffba468829bf9b63d28b49af4c0642",
-          "size": 4839374
+          "path": "variants/booblord/shipped/parts/3ca990530feb8e39.azkp",
+          "sha256": "3ca990530feb8e39730af06a79f5e970bce3f82865938f3c4659869fab6eebdb",
+          "size": 121
         },
         {
           "path": "variants/booblord/shipped/parts/fb0eed0d154c0072.azkp",
