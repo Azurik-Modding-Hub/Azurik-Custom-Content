@@ -8,7 +8,7 @@
       "title": "Booblord",
       "author": "Azurik-Modding-Hub",
       "licence": "MIT",
-      "version": 16,
+      "version": 17,
       "files": [
         {
           "path": "variants/booblord/variant.json",
@@ -479,9 +479,9 @@
           "size": 64024
         },
         {
-          "path": "variants/booblord/shipped/parts/ae7b9d9b02a6a49b.azkp",
-          "sha256": "ae7b9d9b02a6a49b6e3bd07a593d68dce68eede5cc8641e505a7e690333f717c",
-          "size": 121
+          "path": "variants/booblord/shipped/parts/5f3bf5bd712fd989.azkp",
+          "sha256": "5f3bf5bd712fd98913db3dc0ce7d69f03f164fd7ad3c195a982040d65c2a2e12",
+          "size": 122
         },
         {
           "path": "variants/booblord/shipped/parts/d71ac8a8a5e76301.azkp",
@@ -494,9 +494,9 @@
           "size": 766473
         },
         {
-          "path": "variants/booblord/shipped/parts/ac8206d39b7e943f.azkp",
-          "sha256": "ac8206d39b7e943fe2301078d05c453dcc052c938e0070acf662780cdce26ea5",
-          "size": 122
+          "path": "variants/booblord/shipped/parts/958ba89604385aa3.azkp",
+          "sha256": "958ba89604385aa37f6afd7107ccad22d3288877f83c791235f66882ca6922f2",
+          "size": 121
         },
         {
           "path": "variants/booblord/shipped/parts/fb0eed0d154c0072.azkp",
